@@ -1,0 +1,34 @@
+m255
+K4
+z2
+!s11f vlog 2023.3 2023.07, Jul 17 2023
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/ictc/student_data/quangtrung/08_ss8/delay_ff/rtl
+vdelay_ff
+2delay_ff.v
+!s110 1749560997
+!i10b 1
+!s100 HNS::Y3]SG51C^aDWFMiL3
+IMAmT8^gU4NaOJCjWIc1[[1
+R0
+w1749560994
+8delay_ff.v
+Fdelay_ff.v
+!i122 0
+L0 1 24
+VDg1SIo80bB@j0V0VzS_@n1
+OL;L;2023.3;77
+r1
+!s85 0
+31
+!s108 1749560997.000000
+!s107 delay_ff.v|
+!s90 delay_ff.v|
+!i113 0
+o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+tCvgOpt 0
